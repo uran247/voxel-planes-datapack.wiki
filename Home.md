@@ -39,6 +39,7 @@
     - 使える武器は飛行機によって異なります。
 
 ## レシピ
+[レシピページ参照](https://github.com/uran247/voxel-planes-datapack/wiki/%E3%83%AC%E3%82%B7%E3%83%94)
 
 ## 航空機データ
 under construction...
