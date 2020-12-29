@@ -18,7 +18,7 @@
   * [[紫電改]]
 </details>
 <details>
-<summary>レシピ</summary>
+<summary>[[レシピ]]</summary>
 
   * [[レシピ]]
 </details>
