@@ -8,5 +8,5 @@
 <details>
 <summary>レシピ</summary>
 
-  * test
+  * [[レシピ]]
 </details>
