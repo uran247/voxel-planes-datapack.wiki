@@ -20,6 +20,8 @@
   * [[一〇〇式重爆撃機 呑龍]]
   * [[三式戦闘機 飛燕]]
   * [[紫電改]]
+  * [[F4U-1 Corsair]]
+  * [[Fw190D-9]]
 </details>
 <details>
 <summary>[[レシピ]]</summary>
