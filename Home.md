@@ -1,4 +1,7 @@
 # Voxel Planes Wiki
+Voxel Planesの使い方やレシピについてまとめています。
+情報は随時更新していきます。
+
 ## インストール方法
 - releaseよりvoxel-planesとvoxel-planes-resourcepackをDL
 - voxel-planes-resourcepackをリソースパックフォルダに配置し適用
