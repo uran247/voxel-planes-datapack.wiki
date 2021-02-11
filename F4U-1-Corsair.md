@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/planes/f4u1.png" width="640">
+<img src="https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/planes/f4u-1.png" width="640">
 
 ## デフォルト武器
 * 12,.7mm機銃×6
@@ -8,4 +8,4 @@
 * 対地ロケット
 
 ## レシピ
-![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/f4u1.PNG)
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/f4u-1.PNG)
