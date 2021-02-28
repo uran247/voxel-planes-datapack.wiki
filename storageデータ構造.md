@@ -24,3 +24,23 @@
 ||speed||int|o|弾速[0.1block/tick]|
 ||bullets||array|o|各弾薬の情報を格納する配列|
 |||offset|int array|o|機体中心を原点にした発射位置座標[x,y,z]|
+
+## .weapon.weapon-list[].data{type:bomb}
+|項目名|||型|必須|概要|
+|-|-|-|-|-|-|
+|data|||compound|o|武器のステータス|
+||name||string|o|武器の名前|
+||type||string|o|武器の種類|
+||max-ammunition||int|o|最大弾薬数|
+||current-ammunition||int|o|現在弾薬数|
+||max-reload||int|o|弾薬が0になったときのリロード時間|
+||current-reload||int|o|現在のリロード完了までの時間|
+||bombs||array|o|各爆弾の情報を格納する配列|
+|||offset|int array|o|機体中心を原点にした懸架位置座標[x,y,z]|
+|||weight|string|o|爆弾の重量|
+|||type|string|o|爆弾の種類|
+|||damage|int|o|爆弾の最大ダメージ|
+|||acc-cor|int|o|爆弾装備時の加速度減少量|
+|||pitch-cor|int|o|爆弾装備時のピッチ速度減少量|
+|||yaw-corr|int|o|爆弾装備時のヨー速度減少量|
+|||cmd|int|o|爆弾装のCustomModelData|
