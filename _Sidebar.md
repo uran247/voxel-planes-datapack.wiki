@@ -30,3 +30,8 @@
   * [[武器レシピ]]
   * [[アイテムレシピ]]
 </details>
+<details>
+<summary>開発関連情報</summary>
+
+  * [[storageデータ構造]]
+</details>
