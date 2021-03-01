@@ -21,9 +21,9 @@
 ||current-reload||int|o|現在のリロード完了までの時間|
 ||tracer||string|o|曳光弾の色|
 ||damage||int|o|ダメージ量|
-||speed||int|o|弾速[0.1block/tick]|
+||speed||double|o|弾速[block/tick]|
 ||bullets||array|o|各弾薬の情報を格納する配列|
-|||offset|int array|o|機体中心を原点にした発射位置座標[x,y,z]|
+|||offset|double array|o|機体中心を原点にした発射位置座標[x,y,z]|
 
 ## .weapon.weapon-list[].data{type:bomb}
 |項目名|||型|必須|概要|
@@ -36,7 +36,7 @@
 ||max-reload||int|o|弾薬が0になったときのリロード時間|
 ||current-reload||int|o|現在のリロード完了までの時間|
 ||bombs||array|o|各爆弾の情報を格納する配列|
-|||offset|int array|o|機体中心を原点にした懸架位置座標[x,y,z]|
+|||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
 |||weight|string|o|爆弾の重量|
 |||type|string|o|爆弾の種類|
 |||damage|int|o|爆弾の最大ダメージ|
@@ -56,7 +56,7 @@
 ||max-reload||int|o|弾薬が0になったときのリロード時間|
 ||current-reload||int|o|現在のリロード完了までの時間|
 ||rockets||array|o|各爆弾の情報を格納する配列|
-|||offset|int array|o|機体中心を原点にした懸架位置座標[x,y,z]|
+|||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
 |||weight|string|o|爆弾の重量|
 |||type|string|o|爆弾の種類|
 |||damage|int|o|爆弾の最大ダメージ|
