@@ -37,7 +37,7 @@
 ||current-reload||int|o|現在のリロード完了までの時間|
 ||bombs||array|o|各爆弾の情報を格納する配列|
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
-|||weight|string|o|爆弾の重量|
+|||weight-tag|string|o|爆弾の重量|
 |||type|string|o|爆弾の種類|
 |||damage|int|o|爆弾の最大ダメージ|
 |||acc-cor|int|o|爆弾装備時の加速度減少量|
@@ -57,7 +57,7 @@
 ||current-reload||int|o|現在のリロード完了までの時間|
 ||rockets||array|o|各爆弾の情報を格納する配列|
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
-|||weight|string|o|爆弾の重量|
+|||weight-tag|string|o|爆弾の重量|
 |||type|string|o|爆弾の種類|
 |||damage|int|o|爆弾の最大ダメージ|
 |||acc-cor|int|o|爆弾装備時の加速度減少量|
