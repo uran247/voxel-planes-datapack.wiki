@@ -5,7 +5,7 @@
 [[使い方]]
 
 <details>
-<summary>[[航空機データ]]</summary>
+<summary>航空機データ</summary>
 
   * [[九六式艦上戦闘機]]
   * [[零式艦上戦闘機二一型]]
