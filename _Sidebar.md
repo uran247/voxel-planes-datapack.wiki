@@ -22,6 +22,10 @@
   * [[紫電改]]
   * [[F4U-1 Corsair]]
   * [[Fw190D-9]]
+  * [[Swordfish Mk.I]]
+  * [[Spitfire Mk.IX]]
+  * [[Firefly Mk.V]]
+  * [[Seafury FB.11]]
 </details>
 <details>
 <summary>[[レシピ]]</summary>
