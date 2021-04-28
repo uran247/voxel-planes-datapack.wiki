@@ -105,3 +105,6 @@
 ||aileron| | |double|o|aileronのパーツHP|
 ||elevetor| | |double|o|elevetorのパーツHP|
 ||radder| | |double|o|radderのパーツHP|
+|hitbox| | | |compound|o|飛行機のパーツのデータ|
+||parts-name| | |compound|o|飛行機のパーツの名前[engine,body,aileron-r,aileron-l,elevator-r,elevator-l,radder,cockpit]|
+|||offset| |array|o|機体中心を原点にしたパーツの位置座標[x,y,z]|
