@@ -69,4 +69,21 @@
 |||yaw-corr|int|o|爆弾装備時のヨー速度減少量|
 |||cmd|int|o|爆弾装のCustomModelData|
 
-## planena
+## voxel-planes:plane plane-name.plane-data
+|項目名||||型|必須|概要|
+|-|-|-|-|-|-|-|
+|plane-type| | | | | | |
+|tier| | | | | | |
+|flight-model| | | | | | |
+||weight| | | | | |
+||energy-loss-rate| | | | | |
+||speed| | | | | |
+|||max-speed| | | | |
+|||cruise-speed| | | | |
+|||climb-rate| | | | |
+|||stall-speed| | | | |
+||engine| | | | | |
+|||type| | | | |
+|||horse-power| | | | |
+|||thrust| | | | |
+|||number| | | | |
