@@ -83,7 +83,7 @@
 |||climb-rate| |int|o|上昇率[m/s]|
 |||stall-speed| |int|o|失速速度[km/h]|
 ||engine| | |compound|o|エンジンパラメータ|
-|||type| |compound|o|エンジンの種類[recipro,jet]|
+|||type| |string|o|エンジンの種類[recipro,jet,rocket]|
 |||horse-power| |int| |レシプロエンジンの出力[馬力]|
 |||thrust| |int| |ジェットエンジンの推力[kgf]|
 |||number| |int|o|エンジンの数|
@@ -99,3 +99,9 @@
 ||right-wing| | |compound| |右主翼のCMD、機体モデルを分割した場合使用|
 ||left-wing| | |compound| |左主翼のCMD、機体モデルを分割した場合使用|
 ||tail| | |compound| |機体後部のCMD、機体モデルを分割した場合使用|
+|hp| | | |compound|o|飛行機のパーツHP|
+||engine| | |double|o|engineのパーツHP|
+||body| | |double|o|bodyのパーツHP|
+||aileron| | |double|o|aileronのパーツHP|
+||elevetor| | |double|o|elevetorのパーツHP|
+||radder| | |double|o|radderのパーツHP|
