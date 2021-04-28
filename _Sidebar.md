@@ -28,7 +28,7 @@
   * [[Seafury FB.11]]
 </details>
 <details>
-<summary>[[レシピ]]</summary>
+<summary>レシピ</summary>
 
   * [[航空機レシピ]]
   * [[武器レシピ]]
