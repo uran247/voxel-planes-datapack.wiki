@@ -72,18 +72,30 @@
 ## voxel-planes:plane plane-name.plane-data
 |項目名||||型|必須|概要|
 |-|-|-|-|-|-|-|
-|plane-type| | | | | | |
-|tier| | | | | | |
-|flight-model| | | | | | |
-||weight| | | | | |
-||energy-loss-rate| | | | | |
-||speed| | | | | |
-|||max-speed| | | | |
-|||cruise-speed| | | | |
-|||climb-rate| | | | |
-|||stall-speed| | | | |
-||engine| | | | | |
-|||type| | | | |
-|||horse-power| | | | |
-|||thrust| | | | |
-|||number| | | | |
+|plane-type| | | |string|o|航空機の種類[fighter,bomber,attacker]|
+|tier| | | |int|o|航空機のtier[1-7]|
+|flight-model| | | |compound|o|飛行ステータス|
+||weight| | |int|o|航空機の重量[kg]|
+||energy-loss-rate| | |double|o|旋回時の抵抗上昇率|
+||speed| | |compound|o|飛行機の速度データ|
+|||max-speed| |int|o|最高速度[km/h]|
+|||cruise-speed| |int|o|巡航速度[km/h]|
+|||climb-rate| |int|o|上昇率[m/s]|
+|||stall-speed| |int|o|失速速度[km/h]|
+||engine| | |compound|o|エンジンパラメータ|
+|||type| |compound|o|エンジンの種類[recipro,jet]|
+|||horse-power| |int| |レシプロエンジンの出力[馬力]|
+|||thrust| |int| |ジェットエンジンの推力[kgf]|
+|||number| |int|o|エンジンの数|
+||turn-rate| | |compound|o|旋回パラメータ|
+|||pitch| |float|o|ピッチ速度[degree/s]|
+|||yaw| |float|o|ヨー速度[degree/s]|
+|||roll| |float|o|ロール速度[degree/s]|
+|model-data| | | |compound|o|飛行機のCMD|
+||body| | |compound|o|機体のCMD|
+|||parking-cmd| |int|o|駐機時のCMD|
+|||rolling-cmd| |int|o|滑走時のCMD|
+|||flying-cmd| |int|o|飛行時のCMD|
+||right-wing| | |compound| |右主翼のCMD、機体モデルを分割した場合使用|
+||left-wing| | |compound| |左主翼のCMD、機体モデルを分割した場合使用|
+||tail| | |compound| |機体後部のCMD、機体モデルを分割した場合使用|
