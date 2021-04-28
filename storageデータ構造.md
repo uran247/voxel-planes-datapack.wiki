@@ -1,4 +1,6 @@
 ## .weapon
+武器データを保存する
+
 |項目名|||型|必須|概要|
 |-|-|-|-|-|-|
 |weapon|||compound|o|武器についての情報を保存|
@@ -37,7 +39,8 @@
 ||current-reload||int|o|現在のリロード完了までの時間|
 ||bombs||array|o|各爆弾の情報を格納する配列|
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
-|||weight-tag|string|o|爆弾の重量|
+|||kind|string|o|爆弾の重量、単位付きの数値文字列|
+|||weight|int|o|爆弾の重量[kg]|
 |||type|string|o|爆弾の種類|
 |||damage|int|o|爆弾の最大ダメージ|
 |||acc-cor|int|o|爆弾装備時の加速度減少量|
@@ -57,10 +60,13 @@
 ||current-reload||int|o|現在のリロード完了までの時間|
 ||rockets||array|o|各爆弾の情報を格納する配列|
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
-|||weight-tag|string|o|爆弾の重量|
+|||kind|string|o|爆弾の重量、単位付きの数値文字列|
+|||weight|int|o|爆弾の重量[kg]|
 |||type|string|o|爆弾の種類|
 |||damage|int|o|爆弾の最大ダメージ|
 |||acc-cor|int|o|爆弾装備時の加速度減少量|
 |||pitch-cor|int|o|爆弾装備時のピッチ速度減少量|
 |||yaw-corr|int|o|爆弾装備時のヨー速度減少量|
 |||cmd|int|o|爆弾装のCustomModelData|
+
+## planena
