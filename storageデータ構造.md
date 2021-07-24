@@ -108,3 +108,10 @@
 |hitbox| | | |compound|o|飛行機のパーツのデータ|
 ||parts-name| | |compound|o|飛行機のパーツの名前[engine,body,aileron-r,aileron-l,elevator-r,elevator-l,radder,cockpit]|
 |||offset| |array|o|機体中心を原点にしたパーツの位置座標[x,y,z]|
+
+## .ai
+AI航空機のデータを保存
+
+|項目名|||型|必須|概要|
+|-|-|-|-|-|-|
+|waypoints|||array||飛行経路の情報を保存|
