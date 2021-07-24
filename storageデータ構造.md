@@ -117,3 +117,4 @@ AI航空機のデータを保存
 |waypoints|||array||飛行経路の座標リスト保存|
 ||Pos||double array||目標座標|
 ||current-waypoint||boolean||現在の目的座標であることを示すフラグ|
+|current-waypoint-index|||int||現在の目的地がwaypointsの何番目かを示す|
