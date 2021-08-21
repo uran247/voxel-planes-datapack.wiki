@@ -1,6 +1,6 @@
 ## How To Use
 ### Crafting Aircraft
-- You can craft an aircraft by using crafting table. The recipes are in recipe page.
+- You can craft an aircraft by using crafting table. The recipes are in [[recipe page|レシピ]].
 
 ### Summon/Reverse to item aircrafts
 - Right click a block while holding an aircraft item, you can summon an aircraft.
