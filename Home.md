@@ -12,4 +12,4 @@ Voxel Planesの使い方やレシピについてまとめています。
 [レシピページ](https://github.com/uran247/voxel-planes-datapack/wiki/%E3%83%AC%E3%82%B7%E3%83%94)参照
 
 ## 航空機データ
-[航空機データページ](https://github.com/uran247/voxel-planes-datapack/wiki/%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%83%87%E3%83%BC%E3%82%BF)参照
+右側のサイドバー参照
