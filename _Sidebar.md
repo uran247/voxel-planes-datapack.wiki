@@ -1,12 +1,8 @@
 [[Home]]
 
-[[インストール方法]]
+[[インストール方法]] / [[How-To-Install]]
 
-[[How-To-Install]]
-
-[[使い方]]
-
-[[How-To-Use]]
+[[使い方]] / [[How-To-Use]]
 
 <details>
 <summary>航空機データ</summary>
