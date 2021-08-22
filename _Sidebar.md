@@ -2,7 +2,11 @@
 
 [[インストール方法]]
 
+[[How-To-Install]]
+
 [[使い方]]
+
+[[How-To-Use]]
 
 <details>
 <summary>航空機データ</summary>
