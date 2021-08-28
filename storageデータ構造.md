@@ -60,14 +60,15 @@
 ||current-reload||int|o|現在のリロード完了までの時間|
 ||rockets||array|o|各爆弾の情報を格納する配列|
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
-|||kind|string|o|爆弾の重量、単位付きの数値文字列|
-|||weight|int|o|爆弾の重量[kg]|
-|||type|string|o|爆弾の種類|
-|||damage|int|o|爆弾の最大ダメージ|
-|||acc-cor|int|o|爆弾装備時の加速度減少量|
-|||pitch-cor|int|o|爆弾装備時のピッチ速度減少量|
-|||yaw-corr|int|o|爆弾装備時のヨー速度減少量|
-|||cmd|int|o|爆弾装のCustomModelData|
+|||kind|string|o|ロケットの重量、単位付きの数値文字列|
+|||weight|int|o|ロケットの重量[kg]|
+|||type|string|o|ロケットの種類|
+|||damage|int|o|ロケットの最大ダメージ|
+|||acc-cor|int|o|ロケット装備時の加速度減少量|
+|||pitch-cor|int|o|ロケット装備時のピッチ速度減少量|
+|||yaw-corr|int|o|ロケット装備時のヨー速度減少量|
+|||cmd|int|o|ロケットのCustomModelData|
+|||launched-cmd|int||ロケット発射後のCustomModelData|
 
 ## voxel-planes:plane plane-name.plane-data
 |項目名||||型|必須|概要|
