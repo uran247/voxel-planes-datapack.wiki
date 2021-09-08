@@ -62,4 +62,4 @@
 ![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/bf109g.PNG)
 
 #### Me 262A-1A
-![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/me262-a1a.PNG)
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/me262a1a.PNG)
