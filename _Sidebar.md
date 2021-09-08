@@ -26,6 +26,9 @@
   * [[Spitfire Mk.IX]]
   * [[Firefly Mk.V]]
   * [[Seafury FB.11]]
+  * [[Ju 87 B]]
+  * [[Bf 109 G]]
+  * [[Me 262A-1A]]
 </details>
 <details>
 <summary>レシピ</summary>
