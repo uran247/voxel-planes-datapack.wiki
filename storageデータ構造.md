@@ -111,6 +111,7 @@
 ||parts-name| | |compound|o|飛行機のパーツの名前[engine,body,aileron-r,aileron-l,elevator-r,elevator-l,radder,cockpit]|
 |||offset| |array|o|機体中心を原点にしたパーツの位置座標[x,y,z]|
 |||size| |int|o|パーツの当たり判定の大きさ(0-126)|
+|||max-hp| |double|o|パーツの最大HP(0-1024)|
 
 ## .status
 |項目名|||型|必須|概要|
