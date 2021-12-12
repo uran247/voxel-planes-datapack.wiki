@@ -41,4 +41,5 @@
 <summary>開発関連情報</summary>
 
   * [[storageデータ構造]]
+  * [[エンティティの保持データ一覧]]
 </details>
