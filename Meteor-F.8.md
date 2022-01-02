@@ -9,3 +9,6 @@
 
 ## レシピ
 ![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/meteorf8.PNG)
+
+## その他
+モデル製作者: [@sagami_DDH142](https://twitter.com/sagami_DDH142)
