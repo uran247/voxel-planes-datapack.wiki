@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/planes/f4u-1.png" width="640">
 
 ## デフォルト武器
-* 12,.7mm機銃×6
+* 12.7mm機銃×6
 
 ## 追加可能武器
 * 500kg爆弾x2
