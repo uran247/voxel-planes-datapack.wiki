@@ -29,6 +29,11 @@
   * [[Ju 87 B]]
   * [[Bf 109 G]]
   * [[Me 262A-1A]]
+  * [[SBD-3]]
+  * [[P-38L]]
+  * [[P-47D]]
+  * [[B-17G]]
+  * [[Meteor F.8]]
 </details>
 <details>
 <summary>レシピ</summary>
