@@ -38,3 +38,9 @@
 - Bombs and rockets cannot destroy blocks.
 - You can add available weapons by putting weapon items to an aircrafts inventory.
     - Available weapons deffer depending on aircraft.
+
+### Configuration
+- You can change some configurations by below commands.
+  - Terrain destroy(Do not work with peaceful)
+    - enable: `/scoreboard players set #destroy-terrain vp.config 1`
+    - disable: `/scoreboard players set #destroy-terrain vp.config 0`
