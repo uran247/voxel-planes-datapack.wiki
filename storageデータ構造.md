@@ -71,6 +71,27 @@
 |||cmd|int|o|ロケットのCustomModelData|
 |||launched-cmd|int||ロケット発射後のCustomModelData|
 
+## .weapon.weapon-list[].data{type:missile}
+|項目名|||型|必須|概要|
+|-|-|-|-|-|-|
+|data|||compound|o|武器のステータス|
+||name||string|o|武器の名前|
+||type||string|o|武器の種類|
+||max-ammunition||int|o|最大弾薬数|
+||current-ammunition||int|o|現在弾薬数|
+||max-reload||int|o|弾薬が0になったときのリロード時間|
+||current-reload||int|o|現在のリロード完了までの時間|
+||rockets||array|o|各爆弾の情報を格納する配列|
+|||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
+|||kind|string|o|ミサイルの重量、単位付きの数値文字列|
+|||weight|int|o|ミサイルの重量[kg]|
+|||type|string|o|ミサイルの種類|
+|||damage|int|o|ミサイルの最大ダメージ|
+|||cmd|int|o|ミサイルのCustomModelData|
+|||launched-cmd|int||ミサイル発射後のCustomModelData|
+|||turn-rate|float||ミサイルの旋回速度[degree/s]|
+|||max-speed|float||ミサイルの最大速度[tick/s]|
+
 ## voxel-planes:plane plane-name.plane-data
 |項目名||||型|必須|概要|
 |-|-|-|-|-|-|-|
