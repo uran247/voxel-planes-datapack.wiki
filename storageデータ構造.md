@@ -14,7 +14,7 @@
 |-|-|-|-|-|-|
 |data|||compound|o|武器のステータス|
 ||name||string|o|武器の名前|
-||type||string|o|武器の種類|
+||type||string|o|武器の種類[gun]|
 ||size||string|o|武器の口径|
 ||max-ammunition||int|o|最大弾薬数|
 ||current-ammunition||int|o|現在弾薬数|
@@ -33,7 +33,7 @@
 |-|-|-|-|-|-|
 |data|||compound|o|武器のステータス|
 ||name||string|o|武器の名前|
-||type||string|o|武器の種類|
+||type||string|o|武器の種類[normal,thermobaric,cluster,bunker-buster,incendiary]|
 ||max-ammunition||int|o|最大弾薬数|
 ||current-ammunition||int|o|現在弾薬数|
 ||max-reload||int|o|弾薬が0になったときのリロード時間|
@@ -54,7 +54,7 @@
 |-|-|-|-|-|-|
 |data|||compound|o|武器のステータス|
 ||name||string|o|武器の名前|
-||type||string|o|武器の種類|
+||type||string|o|武器の種類[normal,fuse]|
 ||max-ammunition||int|o|最大弾薬数|
 ||current-ammunition||int|o|現在弾薬数|
 ||max-reload||int|o|弾薬が0になったときのリロード時間|
@@ -76,7 +76,7 @@
 |-|-|-|-|-|-|
 |data|||compound|o|武器のステータス|
 ||name||string|o|武器の名前|
-||type||string|o|武器の種類|
+||type||string|o|武器の種類[ir,radar,beam]|
 ||max-ammunition||int|o|最大弾薬数|
 ||current-ammunition||int|o|現在弾薬数|
 ||max-reload||int|o|弾薬が0になったときのリロード時間|
