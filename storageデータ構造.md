@@ -33,7 +33,7 @@
 |-|-|-|-|-|-|
 |data|||compound|o|武器のステータス|
 ||name||string|o|武器の名前|
-||type||string|o|武器の種類[normal,thermobaric,cluster,bunker-buster,incendiary]|
+||type||string|o|武器の種類|
 ||max-ammunition||int|o|最大弾薬数|
 ||current-ammunition||int|o|現在弾薬数|
 ||max-reload||int|o|弾薬が0になったときのリロード時間|
@@ -42,7 +42,7 @@
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
 |||kind|string|o|爆弾の重量、単位付きの数値文字列|
 |||weight|int|o|爆弾の重量[kg]|
-|||type|string|o|爆弾の種類|
+|||type|string|o|爆弾の種類[normal,thermobaric,cluster,bunker-buster,incendiary]|
 |||damage|int|o|爆弾の最大ダメージ|
 |||acc-cor|int|o|爆弾装備時の加速度減少量|
 |||pitch-cor|int|o|爆弾装備時のピッチ速度減少量|
@@ -54,7 +54,7 @@
 |-|-|-|-|-|-|
 |data|||compound|o|武器のステータス|
 ||name||string|o|武器の名前|
-||type||string|o|武器の種類[normal,fuse]|
+||type||string|o|武器の種類|
 ||max-ammunition||int|o|最大弾薬数|
 ||current-ammunition||int|o|現在弾薬数|
 ||max-reload||int|o|弾薬が0になったときのリロード時間|
@@ -63,7 +63,7 @@
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
 |||kind|string|o|ロケットの重量、単位付きの数値文字列|
 |||weight|int|o|ロケットの重量[kg]|
-|||type|string|o|ロケットの種類|
+|||type|string|o|ロケットの種類[normal,fuse]|
 |||damage|int|o|ロケットの最大ダメージ|
 |||acc-cor|int|o|ロケット装備時の加速度減少量|
 |||pitch-cor|int|o|ロケット装備時のピッチ速度減少量|
@@ -76,7 +76,7 @@
 |-|-|-|-|-|-|
 |data|||compound|o|武器のステータス|
 ||name||string|o|武器の名前|
-||type||string|o|武器の種類[ir,radar,beam]|
+||type||string|o|武器の種類|
 ||max-ammunition||int|o|最大弾薬数|
 ||current-ammunition||int|o|現在弾薬数|
 ||max-reload||int|o|弾薬が0になったときのリロード時間|
@@ -85,7 +85,7 @@
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
 |||kind|string|o|ミサイルの重量、単位付きの数値文字列|
 |||weight|int|o|ミサイルの重量[kg]|
-|||type|string|o|ミサイルの種類|
+|||type|string|o|ミサイルの種類[ir,radar,beam]|
 |||damage|int|o|ミサイルの最大ダメージ|
 |||cmd|int|o|ミサイルのCustomModelData|
 |||launched-cmd|int||ミサイル発射後のCustomModelData|
