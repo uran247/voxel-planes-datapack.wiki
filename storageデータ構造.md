@@ -89,8 +89,8 @@
 |||damage|int|o|ミサイルの最大ダメージ|
 |||cmd|int|o|ミサイルのCustomModelData|
 |||launched-cmd|int||ミサイル発射後のCustomModelData|
-|||turn-rate|float||ミサイルの旋回速度[degree/s]|
-|||max-speed|float||ミサイルの最大速度[tick/s]|
+|||turn-rate|float|o|ミサイルの旋回速度[degree/s]|
+|||max-speed|float|o|ミサイルの最大速度[tick/s]|
 
 ## voxel-planes:plane plane-name.plane-data
 |項目名||||型|必須|概要|
