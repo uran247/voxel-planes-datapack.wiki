@@ -71,7 +71,7 @@
 |||cmd|int|o|ロケットのCustomModelData|
 |||launched-cmd|int||ロケット発射後のCustomModelData|
 
-## .weapon.weapon-list[].data{type:missile}
+## .weapon.weapon-list[].data{type:ir-missile}
 |項目名|||型|必須|概要|
 |-|-|-|-|-|-|
 |data|||compound|o|武器のステータス|
@@ -85,7 +85,7 @@
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
 |||kind|string|o|ミサイルの重量、単位付きの数値文字列|
 |||weight|int|o|ミサイルの重量[kg]|
-|||type|string|o|ミサイルの種類[ir,radar,beam]|
+|||type|string|o|ミサイルの種類[ir]|
 |||damage|int|o|ミサイルの最大ダメージ|
 |||cmd|int|o|ミサイルのCustomModelData|
 |||launched-cmd|int||ミサイル発射後のCustomModelData|
