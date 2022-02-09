@@ -82,7 +82,6 @@
 ||max-reload||int|o|弾薬が0になったときのリロード時間|
 ||current-reload||int|o|現在のリロード完了までの時間|
 ||target-uuid||int array||ターゲットのUUID|
-||lockon-time||int|o|現在のロックオン実行時間|
 ||missiles||array|o|各爆弾の情報を格納する配列|
 |||offset|double array|o|機体中心を原点にした懸架位置座標[x,y,z]|
 |||kind|string|o|ミサイルの重量、単位付きの数値文字列|
