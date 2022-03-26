@@ -34,6 +34,10 @@
   * [[P-47D]]
   * [[B-17G]]
   * [[Meteor F.8]]
+  * [[P-51D]]
+  * [[P-39N]]
+  * [[TBF Avenger]]
+  * [[F-86F]]
 </details>
 <details>
 <summary>レシピ</summary>
