@@ -8,4 +8,4 @@
 * 250lb爆弾x1
 
 ## レシピ
-![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/spitfiremkix.PNG)
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier3/spitfiremkix.PNG)

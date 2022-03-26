@@ -8,4 +8,4 @@
 * ロケット弾x12
 
 ## レシピ
-![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/seafuryfb11.PNG)
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier4/seafuryfb11.PNG)

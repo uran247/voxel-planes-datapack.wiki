@@ -8,4 +8,4 @@
 * 対地ロケット
 
 ## レシピ
-![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/f4u-1.PNG)
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier2/f4u-1.PNG)

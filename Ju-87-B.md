@@ -6,4 +6,4 @@
 * 250kg 爆弾x1
 
 ## レシピ
-![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/ju87b.PNG)
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier1/ju87b.PNG)

@@ -8,4 +8,4 @@
 * ロケット弾x16
 
 ## レシピ
-![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/fireflymkv.PNG)
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier3/fireflymkv.PNG)

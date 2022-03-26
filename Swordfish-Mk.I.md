@@ -8,4 +8,4 @@
 * 魚雷(爆弾と交換)
 
 ## レシピ
-![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/swordfish.PNG)
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier1/swordfish.PNG)
