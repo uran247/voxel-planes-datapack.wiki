@@ -35,7 +35,7 @@
 ![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier3/ki-61.PNG)
 
 #### N1K2
-![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier4/n1k2.PNG)
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier3/n1k2.PNG)
 
 #### F4U-1 Corsair
 ![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier2/f4u-1.PNG)
