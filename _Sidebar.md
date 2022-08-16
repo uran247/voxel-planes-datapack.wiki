@@ -38,6 +38,11 @@
   * [[P-39N]]
   * [[TBF Avenger]]
   * [[F-86F]]
+  * [[yak-9U]]
+  * [[La-5FN]]
+  * [[Il-2M]]
+  * [[Pe-2]]
+  * [[MiG-15bis]]
 </details>
 <details>
 <summary>レシピ</summary>
