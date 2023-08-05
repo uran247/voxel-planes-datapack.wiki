@@ -11,3 +11,15 @@
 * plane:move/plane-move/flying/set-max-pitch
 * function util:fill-angle-gap
   * 返り値をreturn run scoreboard players getで返す
+* plane:move/plane-move/flying
+  * スコア分TP部分を別functionに切り出す
+  * 切り出した先で^ ^ ^$(vp.speed)分TP
+* plane:position/position-individual
+  * 飛行機召喚時に飛行機名をエンティティ個別ストレージに保存
+  * このfunction実行時に飛行機名をエンティティ個別ストレージから取り出し名前を引数にitem:plane2item/plane2item-individual-plane実行
+* plane-data:d3a/xxx-position
+  * 飛行機召喚時に座標をエンティティ個別ストレージに保存
+  * このfunction実行時に座標をエンティティ個別ストレージから取り出しTPの値に座標を代入
+* plane:position/util/calc-displacement
+* plane:position/calc-offset
+  * マクロでストレージの値分向き相対TPに変更
