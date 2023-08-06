@@ -26,3 +26,5 @@
 * (マクロ化するとコマンド実行回数が増えるので保留)plane:weapon/util/check-ground/step1
   * マクロを使った再帰にする
   * ^ ^ ^$(dist)分実行座標をずらし、$(dist)/2の値を再帰functionに渡す、引数で渡ってきた数値が1未満なら終了
+* plane:weapon/util/calc-droptime
+  * 再帰部分をwhileループにする
