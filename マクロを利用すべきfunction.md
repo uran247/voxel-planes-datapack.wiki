@@ -23,3 +23,6 @@
 * plane:position/util/calc-displacement
 * plane:position/calc-offset
   * マクロでストレージの値分向き相対TPに変更
+* plane:weapon/util/check-ground/step1
+  * マクロを使った再帰にする
+  * ^ ^ ^$(dist)分実行座標をずらし、$(dist)/2の値を再帰functionに渡す、引数で渡ってきた数値が1未満なら終了
