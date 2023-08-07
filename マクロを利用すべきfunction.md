@@ -25,6 +25,9 @@
 * plane:position/util/move-parts
 * plane-data:util/gun-set-position
 * plane:weapon/use-weapon/use-bomb
+* plane:weapon/use-weapon/use-rocket
+* plane:weapon/use-weapon/use-torpedo
+* plane:weapon/use-weapon/use-ir-missile
   * マクロでストレージの値分向き相対TPに変更
 * (マクロ化するとコマンド実行回数が増えるので保留)plane:weapon/util/check-ground/step1
   * マクロを使った再帰にする
@@ -37,4 +40,12 @@
 * plane:weapon/util/summon-bullet
   * armor_standをitem_displayにする
 * plane:weapon/use-weapon/use-bomb
-  * 土台用AECを廃止 
+* plane:weapon/use-weapon/use-rocket
+* plane:weapon/use-weapon/use-torpedo
+* plane:weapon/use-weapon/use-ir-missile
+  * 土台用AECを廃止
+* plane:equip/equip-manager
+  * 飛行機召喚時に飛行機名をエンティティ個別ストレージに保存
+  * このfunction実行時に飛行機名をエンティティ個別ストレージから取り出し名前を引数にplane-data:*/*-equip実行
+* plane:weapon/change-current-weapon
+  *current-weapon変更のところをマクロでindex直接指定にする
