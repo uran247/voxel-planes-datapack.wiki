@@ -48,4 +48,4 @@
   * 飛行機召喚時に飛行機名をエンティティ個別ストレージに保存
   * このfunction実行時に飛行機名をエンティティ個別ストレージから取り出し名前を引数にplane-data:*/*-equip実行
 * plane:weapon/change-current-weapon
-  *current-weapon変更のところをマクロでindex直接指定にする
+  * current-weapon変更のところをマクロでindex直接指定にする
