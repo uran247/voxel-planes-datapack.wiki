@@ -22,6 +22,9 @@
   * このfunction実行時に座標をエンティティ個別ストレージから取り出しTPの値に座標を代入
 * plane:position/util/calc-displacement
 * plane:position/calc-offset
+* plane:position/util/move-parts
+* plane-data:util/gun-set-position
+* plane:weapon/use-weapon/use-bomb
   * マクロでストレージの値分向き相対TPに変更
 * (マクロ化するとコマンド実行回数が増えるので保留)plane:weapon/util/check-ground/step1
   * マクロを使った再帰にする
@@ -31,3 +34,7 @@
 * plane:weapon/util/ir-search-target
   * ロックオン範囲をマクロで可変にする
   * エンティティの向きが機体に対して±30度以内か判定の±30度をマクロで可変にする
+* plane:weapon/util/summon-bullet
+  * armor_standをitem_displayにする
+* plane:weapon/use-weapon/use-bomb
+  * 土台用AECを廃止 
