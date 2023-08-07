@@ -28,3 +28,6 @@
   * ^ ^ ^$(dist)分実行座標をずらし、$(dist)/2の値を再帰functionに渡す、引数で渡ってきた数値が1未満なら終了
 * plane:weapon/util/calc-droptime
   * 再帰部分をwhileループにする
+* plane:weapon/util/ir-search-target
+  * ロックオン範囲をマクロで可変にする
+  * エンティティの向きが機体に対して±30度以内か判定をマクロで可変にする
