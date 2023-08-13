@@ -63,3 +63,45 @@
 
 #### Me 262A-1A
 ![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier5/me262a1a.PNG)
+
+#### P-51D
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier4/p51d.PNG)
+
+#### P-39N
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier2/p39n.PNG)
+
+#### TBF Avenger
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier1/tbf.PNG)
+
+#### F-86F
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier5/f86f.PNG)
+
+#### Pe-2
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier2/pe-2.png)
+
+#### La-5FN
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier3/la5.png)
+
+#### Il-2M
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier3/il2.png)
+
+#### Yak-9U
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier4/yak9u.png)
+
+#### MiG-15bis
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier5/mig15bis.png)
+
+#### D520
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier2/d520.png)
+
+#### MC202
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier2/mc202.PNG)
+
+#### Re.2005
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier4/re2005.png)
+
+#### SAAB21
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier3/saab21.PNG)
+
+#### SAAB29f
+![](https://raw.githubusercontent.com/wiki/uran247/voxel-planes-datapack/images/recipe/planes/tier5/saab29f.png)
