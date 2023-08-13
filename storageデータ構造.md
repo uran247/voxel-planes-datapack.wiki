@@ -120,6 +120,8 @@
 |||parking-cmd| |int|o|駐機時のCMD|
 |||rolling-cmd| |int|o|滑走時のCMD|
 |||flying-cmd| |int|o|飛行時のCMD|
+||landing-pitch| | |float|o|駐機時のピッチ角|
+||scale| | |float array|o|item_displayのスケール|
 ||right-wing| | |compound| |右主翼のCMD、機体モデルを分割した場合使用|
 ||left-wing| | |compound| |左主翼のCMD、機体モデルを分割した場合使用|
 ||tail| | |compound| |機体後部のCMD、機体モデルを分割した場合使用|
