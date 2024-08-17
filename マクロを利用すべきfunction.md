@@ -49,3 +49,9 @@
   * このfunction実行時に飛行機名をエンティティ個別ストレージから取り出し名前を引数にplane-data:*/*-equip実行
 * plane:weapon/change-current-weapon
   * current-weapon変更のところをマクロでindex直接指定にする
+* weapon:gun/move
+  * 11:data modify entity @s Posしてたところをスコア分TPに変更
+* weapon:gun/damage/damage
+  * damageコマンドを使うように修正、そのために非プレイヤーentityも受ける予定のダメージを合算してtick最後に食らわせるように変換する
+* weapon:gun/gun-manager
+  * 曳光弾のモデル表示部分をカラーコードを直接代入にする

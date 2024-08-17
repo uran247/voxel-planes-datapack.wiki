@@ -92,6 +92,8 @@
 |||launched-cmd|int||ミサイル発射後のCustomModelData|
 |||turn-rate|float|o|ミサイルの旋回速度[degree/s]|
 |||max-speed|float|o|ミサイルの最大速度[tick/s]|
+|||seeker-sight-chord|float|o|シーカーの視界をn度とした時の半径1,角度nの円弧の弦の長さ(視界内にエンティティがいるかの確認に使用)|
+|||missile-target-angle-chord|float|o|ミサイルが検出可能な標的との角度をn度とした時の半径1,角度nの円弧の弦の長さ(標的の熱源が見えるかの確認に使用)|
 
 ## voxel-planes:plane plane-name.plane-data
 |項目名||||型|必須|概要|

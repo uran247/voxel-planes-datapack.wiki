@@ -43,6 +43,11 @@
   * [[Il-2M]]
   * [[Pe-2]]
   * [[MiG-15bis]]
+  * [[d520]]
+  * [[mc202]]
+  * [[re2005]]
+  * [[saab21]]
+  * [[saab29f]]
 </details>
 <details>
 <summary>レシピ</summary>
