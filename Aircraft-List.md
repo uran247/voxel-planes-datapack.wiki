@@ -35,6 +35,12 @@
   * [[Spitfire Mk.IX]]
   * [[Firefly Mk.V]]
   * [[Seafury FB.11]]
+  * [[Spitfire Mk.V]]
+  * [[Hurricane MK.II C]]
+  * [[Mosquito B Mk. XVI]]
+  * [[Lancaster B Mk III]]
+  * [[Hunter F.6]]
+  * [[Venom FB.4]]
 
 # USSR
   * [[yak-9U]]
